@@ -1,0 +1,66 @@
+body {
+    font-family: Arial;
+    background: var(--bg);
+    color: var(--text);
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+    transition: 0.3s;
+}
+
+:root {
+    --bg: #ffffff;
+    --text: #000000;
+    --btn: #e7e7e7;
+}
+.dark {
+    --bg: #111;
+    --text: #fff;
+    --btn: #333;
+}
+
+.container {
+    width: 320px;
+}
+
+#display {
+    width: 100%;
+    height: 60px;
+    font-size: 26px;
+    text-align: right;
+    padding: 10px;
+    margin-bottom: 10px;
+    border: none;
+    background: var(--btn);
+    color: var(--text);
+}
+
+.buttons button,
+#scientific button {
+    width: 70px;
+    height: 55px;
+    margin: 5px;
+    background: var(--btn);
+    border: none;
+    font-size: 20px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.zero {
+    width: 150px;
+}
+
+.hide {
+    display: none;
+}
+
+#history {
+    font-size: 14px;
+    padding: 10px;
+    background: var(--btn);
+    border-radius: 8px;
+    height: 80px;
+    overflow-y: auto;
+    margin-bottom: 10px;
+}
